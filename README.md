@@ -3,6 +3,8 @@
 ---
 
 # ✦ Repository Documentation: GitHub High-Resolution Gallery
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![Vanilla JS](https://img.shields.io/badge/Vanilla_JS-F7DF1E?style=flat&logo=javascript&logoColor=black)
 
 This repository serves as a dedicated storage and documentation hub for high-resolution assets and large files associated with the Kajotte Studio project. It is designed to host media that requires significant bandwidth or storage, maintaining the project's commitment to speed and clean architecture.
 
