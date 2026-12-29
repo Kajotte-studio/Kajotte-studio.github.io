@@ -1,4 +1,4 @@
-# &#128737; Security Policy / Polityka Bezpieczeństwa
+# &#128737; Security Policy / Polityka bezpieczeństwa
 [English Version](#en) | [Wersja Polska](#pl)
 
 ---
