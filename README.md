@@ -38,7 +38,6 @@ The official gallery and live preview of this project are hosted via **GitHub Pa
 
 **Security Compliance:**
 * **Continuous Monitoring:** Powered by GitHub CodeQL for automated vulnerability scanning.
-* **Supply Chain Protection:** Active Dependabot monitoring for malware and security updates.
 * **Integrity:** Automated secret protection and push filtering enabled.
 
 ---
